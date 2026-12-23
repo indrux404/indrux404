@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 B.Tech CSE Student | SAP Specialization<br><br>💻 Interested in Software Development, Problem Solving & Technology.<br><br>🚀 Currently learning C++, Data Structures & Algorithms, and SAP ABAP.<br><br>📚 Exploring new technologies and improving my development skills.<br><br>🎯 Focused on learning, building projects, and growing as a Software Developer.
+🎓 B.Tech CSE Student | SAP Specialization<br><br>💻 Interested in Software Development, Problem Solving & Technology.<br><br>🚀C|C++|Data Structures & Algorithm | SAP ABAP <br><br>📚 Exploring new technologies and improving my development skills.<br><br>🎯 Focused on learning, building projects, and growing as a Software Developer.
 
 
 ## 🌐 Socials:
